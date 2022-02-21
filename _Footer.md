@@ -1,4 +1,9 @@
 # Participer à l'effort de traduction
+## Règles à suivre pour la traduction
+Dans tous les objets laisser toujours la mention vers le livre officiel. 
+Si le livre existe en français, c'est le titre français qui doit être référencer sinon le titre en anglais.
+Evitez les descriptions trop précises des objets, car les traductions fr sont sous copyright. Les joueurs/MJs pourront toujours se référer au livre pour avoir plus d'informations.
+
 ## Transmettre les fichiers
 Vous pouvez poster un message sur le discord de [LaFonderie](https://discord.com/channels/715943353409339425/722396272505389087). 
 Je vous enverrais ensuite un message privé pour que vous me fassiez parvenir les fichiers des compendiums. Je les intègrerais ensuite au module.
