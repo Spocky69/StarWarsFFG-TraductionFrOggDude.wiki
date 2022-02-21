@@ -10,7 +10,7 @@ Si vous avez une meilleur idée d'échange de fichier via un espace partagé, je
 1. Allez dans le répertoire Data\worlds\NomDuWorld\packs.
 2. Trouvez le compendium que vous voulez envoyer.
 
-Voir paragraphe Transmettre les fichiers pour transmettre votre fichier .db
+Voir paragraphe **Transmettre les fichiers** pour transmettre votre fichier .db
 
 ### Fournir les compendiums exporter au format JSON à l'aide de Babele
 Vous devez avoir le plugin Babele installé.
@@ -24,7 +24,7 @@ Vous devez avoir le plugin Babele installé.
 8. Cliquez sur votre compendium -fr.
 9. Cliquez sur **Translation** dans le haut de la popup de votre compendium. Choisissez l'option Legacy (par défaut). cliquez sur **Export**.
 
-voir paragraphe Transmettre les fichiers pour transmettre le fichier .zip
+Voir paragraphe **Transmettre les fichiers** pour transmettre le fichier .zip
 
 
 
