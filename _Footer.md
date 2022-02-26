@@ -22,7 +22,7 @@ Voir paragraphe **Transmettre les fichiers** pour transmettre votre fichier .db
 Vous devez avoir le plugin Babele installé.
 1. Télécharger le fichier [Compendiums.zip](https://github.com/Spocky69/StarWarsFFG-TraductionFrOggDude/raw/main/compendiums.zip)
 2. Unzippez le fichiez compendiums.zip dans le dossier **Data** de **FoundryVTT**
-3. Ouvrez votre world.
+3. Ouvrez ou créez votre world spécifique à la traduction
 4. Allez dans **Paramètres->Configuration des options**, onglet **module**. 
 5. Dans la partie Babele, tapez **compendiums **dans la partie **Translations Files Directory**
 6. Relancez FoundryVTT
