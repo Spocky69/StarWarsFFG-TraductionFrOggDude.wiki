@@ -39,8 +39,9 @@ Assurez vous d'être à jour du module de traduction pour ne pas traduire des do
 3. Ouvrez ou créez votre world spécifique à la traduction. Activez le module **Babele** et **Star Wars FFG - Traduction Fr OggDude**
 4. Allez dans **Paramètres->Configuration des options**, onglet **module**
 5. Dans la partie Babele, tapez **compendiums** dans la partie **Translations Files Directory** et cochez la case **Shows Original Name**
-6. Relancez FoundryVTT
-7. Copiez le compendium et renommez le en ajoutant -fr à la fin (exemple oggdude.Gear-fr). Le nom est important car c'est grâce au nom qu'il chargera le bon mapping d'export.
+6. Relancez FoundryVTT. C'est important pour que le mapping de description soit bien pris en compte
+7. Importez les compendiums OggDude
+8. Copiez le compendium et renommez le en ajoutant -fr à la fin (exemple oggdude.Gear-fr). Le nom est important car c'est grâce au nom qu'il chargera le bon mapping d'export.
 8. Ouvrez le compendium et commenez la traduction. !!! Attention !!! Afin de faciliter l'intégration du compendium ne traduisez pas le titre de l'objet, sinon l'id de l'objet change et le module de traduction devient non fonctionnel.
 9. Une fois la traduction finit, Cliquez sur **Translation** dans le haut de la popup de votre compendium. Choisissez l'option Legacy (par défaut). cliquez sur **Export**.
 10. Unzippez le fichier.zip fournit par l'export (exemple world.oggdudegear-fr.zip)
