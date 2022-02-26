@@ -38,7 +38,7 @@ Assurez vous d'être à jour du module de traduction pour ne pas traduire des do
 2. Unzippez le fichiez compendiums.zip dans le dossier **Data** de **FoundryVTT**
 3. Ouvrez votre world.
 4. Allez dans **Paramètres->Configuration des options**, onglet **module**. 
-5. Dans la partie Babele, tapez **compendiums **dans la partie **Translations Files Directory**
+5. Dans la partie Babele, tapez **compendiums **dans la partie **Translations Files Directory** et cochez la case **Shows Original Name**
 6. Relancez FoundryVTT
 7. Copiez le compendium et renommez le en ajoutant -fr à la fin (exemple oggdude.Gear-fr). Le nom est important car c'est grâce au nom qu'il chargera le bon mapping d'export.
 8. Ouvrez le compendium et commenez la traduction. !!! Attention !!! Afin de faciliter l'intégration du compendium ne traduisez pas le titre de l'objet, sinon l'id de l'objet change et le module de traduction devient non fonctionnel.
