@@ -36,8 +36,8 @@ Voir paragraphe **Transmettre les fichiers** pour transmettre le fichier .zip
 Assurez vous d'être à jour du module de traduction pour ne pas traduire des données déjà traduite.
 1. Télécharger le fichier [Compendiums.zip](https://github.com/Spocky69/StarWarsFFG-TraductionFrOggDude/raw/main/compendiums.zip)
 2. Unzippez le fichiez compendiums.zip dans le dossier **Data** de **FoundryVTT**
-3. Ouvrez votre world.
-4. Allez dans **Paramètres->Configuration des options**, onglet **module**. 
+3. Ouvrez ou créez votre world spécifique à la traduction. Activez le module **Babele** et **Star Wars FFG - Traduction Fr OggDude**
+4. Allez dans **Paramètres->Configuration des options**, onglet **module**
 5. Dans la partie Babele, tapez **compendiums **dans la partie **Translations Files Directory** et cochez la case **Shows Original Name**
 6. Relancez FoundryVTT
 7. Copiez le compendium et renommez le en ajoutant -fr à la fin (exemple oggdude.Gear-fr). Le nom est important car c'est grâce au nom qu'il chargera le bon mapping d'export.
