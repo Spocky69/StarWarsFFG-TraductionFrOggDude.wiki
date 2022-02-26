@@ -42,11 +42,12 @@ Assurez vous d'être à jour du module de traduction pour ne pas traduire des do
 6. Relancez FoundryVTT. C'est important pour que le mapping de description soit bien pris en compte
 7. Importez les compendiums OggDude
 8. Copiez le compendium et renommez le en ajoutant -fr à la fin (exemple oggdude.Gear-fr). Le nom est important car c'est grâce au nom qu'il chargera le bon mapping d'export.
-8. Ouvrez le compendium et commenez la traduction. !!! Attention !!! Afin de faciliter l'intégration du compendium ne traduisez pas le titre de l'objet, sinon l'id de l'objet change et le module de traduction devient non fonctionnel.
-9. Une fois la traduction finit, Cliquez sur **Translation** dans le haut de la popup de votre compendium. Choisissez l'option Legacy (par défaut). cliquez sur **Export**.
+9. Relancez FoundryVTT et ouvrez à nouveau votre monde de traduction.
+8. Ouvrez le compendium et commenez la traduction. **!!! Attention !!!** Afin de faciliter l'intégration du compendium ne traduisez pas le titre de l'objet, sinon l'id de l'objet change et le module de traduction devient non fonctionnel.
+9. Une fois la traduction finie, Cliquez sur **Translations** dans le haut de la popup de votre compendium. Choisissez l'option Legacy (par défaut). cliquez sur **Export**.
 10. Unzippez le fichier.zip fournit par l'export (exemple world.oggdudegear-fr.zip)
 11. Ouvrez le fichier .json obtenu (exemple world.oggdudegear-fr.json)
-12. Traduisez le nom des objets directement dans le json !!! Attention !!! ne traduisez que la propriété "name" pas le propriété "id" qui doit rester inchangé.
+12. Traduisez le nom des objets directement dans le json **!!! Attention !!!** ne traduisez que la propriété "name" pas le propriété "id" qui doit rester inchangé.
 
 Voir paragraphe **Transmettre les fichiers** pour transmettre le fichier .json
 
