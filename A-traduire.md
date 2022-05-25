@@ -1,4 +1,3 @@
-# A traduire
 Voici la liste des éléments qu'il reste à traduire.
 Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le signaler sur le discord.
 
