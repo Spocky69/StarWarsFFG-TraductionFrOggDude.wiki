@@ -413,7 +413,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 > * Unlimited Power Carrière Mystique
 
 * Allies and Adversaries
-* Collapse of the Republic
+* Collapse of the Republic (En cours #Thorshko)
 * Dawn of Rebellion - Rebellion Era
 * Rise of the Separatists - Bookmarks, Searchable
 
