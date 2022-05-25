@@ -7,6 +7,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 
 ### Matériel
 * Aux Confins de l'Empire
+> * Livre de Base - Aux Confins de l'Empire
 > * Au coeur de l'inconnu - Carriere Explorateur
 > * Aucune question indiscrète - Carriere Contebandier
 > * Etoiles de la providence
@@ -15,6 +16,34 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 > * No Disintegrations - Carrière Chasseur de Primes
 > * Périlleuses Alliances - Carriere Mercenaire
 > * Special Modifications - Carriere Technicien
+
+* L'Ere de la Rébellion
+> * Livre de Base - L'Ere de la Rébellion
+> * Bastions de la résistance
+> * Cible vérrouillée - Carrière As
+> * Cyphers And Masks - Carrière Espion
+> * Desperate Allies Carrière Diplomate
+> * Forged in Battle Carrière Soldat
+> * Fully Operational - Carrière Ingénieur
+> * Officiers de terrain - Carrière Stratège
+
+* Force et Destinée
+> * Livre de base - Force et Destinée
+> * Disciples of Harmony - Carrière Consulaire
+> * Endless Vigil - Carrière Sentinelle
+> * Knights of Fate - Carrière Guerrier
+> * Les Garants de la Paix - Carrière Gardien
+> * Nexus of Power
+> * Savage Spirits - Carrière Errant
+> * Unlimited Power Carrière Mystique
+
+* Allies and Adversaries
+* Collapse of the Republic
+* Dawn of Rebellion - Rebellion Era
+* Force Awakens Beginner Game (Discovery on Jakku)
+* Rise of the Separatists - Bookmarks, Searchable
+* Gadgets and Gear
+* Starships and Speeders
 
 ### Armes
 
