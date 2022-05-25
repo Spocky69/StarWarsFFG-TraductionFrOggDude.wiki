@@ -73,10 +73,8 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
 * Gadgets and Gear
-* Starships and Speeders
 
 ### Armes
 * Aux Confins de l'Empire
@@ -113,10 +111,8 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
 * Gadgets and Gear
-* Starships and Speeders
 
 ### Armures
 * Aux Confins de l'Empire
@@ -153,10 +149,8 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
 * Gadgets and Gear
-* Starships and Speeders
 
 ### Amélioration Armes
 * Aux Confins de l'Empire
@@ -193,10 +187,8 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
 * Gadgets and Gear
-* Starships and Speeders
 
 ### Amélioration Armures
 * Aux Confins de l'Empire
@@ -233,10 +225,8 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
 * Gadgets and Gear
-* Starships and Speeders
 
 ## Vaisseaux
 
@@ -275,9 +265,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
-* Gadgets and Gear
 * Starships and Speeders
 
 ### Amélioration
@@ -315,9 +303,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
-* Gadgets and Gear
 * Starships and Speeders
 
 ## Item Qualities
@@ -355,10 +341,8 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
 * Gadgets and Gear
-* Starships and Speeders
 
 ## Spécialisations
 * Aux Confins de l'Empire
@@ -395,7 +379,6 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
 
 ## Espèces
@@ -433,7 +416,4 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Allies and Adversaries
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Force Awakens Beginner Game (Discovery on Jakku)
 * Rise of the Separatists - Bookmarks, Searchable
-* Gadgets and Gear
-* Starships and Speeders
