@@ -38,7 +38,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 
 ## Equipements
 
-### Matériel
+### Matériels
 * Aux Confins de l'Empire
 > * Livre de Base - Aux Confins de l'Empire
 > * Au coeur de l'inconnu - Carriere Explorateur
@@ -152,7 +152,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Rise of the Separatists - Bookmarks, Searchable
 * Gadgets and Gear
 
-### Amélioration Armes
+### Améliorations Armes
 * Aux Confins de l'Empire
 > * Livre de Base - Aux Confins de l'Empire
 > * Au coeur de l'inconnu - Carriere Explorateur
@@ -190,7 +190,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Rise of the Separatists - Bookmarks, Searchable
 * Gadgets and Gear
 
-### Amélioration Armures
+### Améliorations Armures
 * Aux Confins de l'Empire
 > * Livre de Base - Aux Confins de l'Empire
 > * Au coeur de l'inconnu - Carriere Explorateur
@@ -229,6 +229,42 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Gadgets and Gear
 
 ## Vaisseaux
+* Aux Confins de l'Empire
+> * Livre de Base - Aux Confins de l'Empire
+> * Au coeur de l'inconnu - Carriere Explorateur
+> * Aucune question indiscrète - Carriere Contebandier
+> * Etoiles de la providence
+> * Horizons Lointains - Carriere Colon
+> * Les Barons de Nal Hutta
+> * No Disintegrations - Carrière Chasseur de Primes
+> * Périlleuses Alliances - Carriere Mercenaire
+> * Special Modifications - Carriere Technicien
+
+* L'Ere de la Rébellion
+> * Livre de Base - L'Ere de la Rébellion
+> * Bastions de la résistance
+> * Cible verrouillée - Carrière As
+> * Cyphers And Masks - Carrière Espion
+> * Desperate Allies Carrière Diplomate
+> * Forged in Battle Carrière Soldat
+> * Fully Operational - Carrière Ingénieur
+> * Officiers de terrain - Carrière Stratège
+
+* Force et Destinée
+> * Livre de base - Force et Destinée
+> * Disciples of Harmony - Carrière Consulaire
+> * Endless Vigil - Carrière Sentinelle
+> * Knights of Fate - Carrière Guerrier
+> * Les Garants de la Paix - Carrière Gardien
+> * Nexus of Power
+> * Savage Spirits - Carrière Errant
+> * Unlimited Power Carrière Mystique
+
+* Allies and Adversaries
+* Collapse of the Republic
+* Dawn of Rebellion - Rebellion Era
+* Rise of the Separatists - Bookmarks, Searchable
+* Starships and Speeders
 
 ### Armes
 * Aux Confins de l'Empire
@@ -268,7 +304,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 * Rise of the Separatists - Bookmarks, Searchable
 * Starships and Speeders
 
-### Amélioration
+### Améliorations
 * Aux Confins de l'Empire
 > * Livre de Base - Aux Confins de l'Empire
 > * Au coeur de l'inconnu - Carriere Explorateur
