@@ -2,7 +2,7 @@ Voici la liste des éléments qu'il reste à traduire.
 Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le signaler sur le discord.
 
 ## Talents
-* Aux Confins de l'Empire
+* Aux Confins de l'Empire (Thorshko)
 > * Livre de Base - Aux Confins de l'Empire
 > * Au coeur de l'inconnu - Carriere Explorateur
 > * Aucune question indiscrète - Carriere Contebandier
@@ -13,7 +13,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 > * Périlleuses Alliances - Carriere Mercenaire
 > * Special Modifications - Carriere Technicien
 
-* L'Ere de la Rébellion
+* L'Ere de la Rébellion (Thorshko)
 > * Livre de Base - L'Ere de la Rébellion
 > * Bastions de la résistance
 > * Cible verrouillée - Carrière As
@@ -34,7 +34,7 @@ Si vous désirez vous occupez d'une ou plusieurs partis à traduire merci de le 
 > * Unlimited Power Carrière Mystique
 * Collapse of the Republic
 * Dawn of Rebellion - Rebellion Era
-* Rise of the Separatists - Bookmarks, Searchable
+* Rise of the Separatists - Bookmarks, Searchable (Thorshko)
 
 ## Equipements
 
