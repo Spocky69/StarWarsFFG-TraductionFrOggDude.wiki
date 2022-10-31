@@ -20,7 +20,7 @@ Voir paragraphe **Transmettre les fichiers** pour transmettre votre fichier .db
 
 ### Fournir les compendiums exporter au format JSON à l'aide de Babele
 Vous devez avoir le plugin Babele installé.
-1. Télécharger le fichier [Compendiums.zip](https://github.com/Spocky69/StarWarsFFG-TraductionFrOggDude/raw/main/compendiums.zip)
+1. Télécharger le fichier [Compendiums.zip](https://github.com/Spocky69/StarWarsFFG-TraductionFrOggDude/blob/StoreOggDudeData/compendiums.zip)
 2. Unzippez le fichiez compendiums.zip dans le dossier **Data** de **FoundryVTT**
 3. Ouvrez ou créez votre world spécifique à la traduction
 4. Allez dans **Paramètres->Configuration des options**, onglet **module**. 
